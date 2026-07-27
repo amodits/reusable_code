@@ -1,0 +1,5 @@
+#####These files and folders will not be tracke by Git tool
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
